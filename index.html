@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#142d27"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>减脂保肌助手</title><style>
 :root{color-scheme:light;--bg:#f3f5f1;--ink:#182923;--muted:#64756d;--accent:#18634f;--line:#dce4dd;--paper:#fff;--danger:#a13632}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}header{background:#142d27;color:#fff;padding:24px 18px 21px}header>div,main,nav>div{max-width:720px;margin:auto}header small{color:#c1d8cd;letter-spacing:.12em}h1{font-size:27px;margin:3px 0}h2{font-size:21px;margin:0 0 12px}h3{font-size:17px;margin:0}p{margin:7px 0}main{padding:14px 14px calc(88px + env(safe-area-inset-bottom))}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:16px;margin:0 0 12px}.muted,small{color:var(--muted);font-size:13px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.between{justify-content:space-between}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{display:block;font-size:13px;color:var(--muted);margin:8px 0 3px}input,select,textarea,button{font:inherit}input,select,textarea{min-width:0;width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:16px}textarea{resize:vertical}button{cursor:pointer;min-height:42px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 12px;font-weight:600}button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}button.danger{color:var(--danger)}button:disabled{opacity:.45}button.full{width:100%;margin-top:10px}.chip{background:#eaf3ed;color:#205541;padding:4px 8px;border-radius:7px;font-size:13px}.big{font-size:29px;font-weight:750;line-height:1.2}.metric{background:#eff4ef;padding:12px;border-radius:12px}.sets{margin-top:10px}.set{display:grid;grid-template-columns:28px minmax(0,1.25fr) minmax(45px,.6fr) minmax(43px,.55fr) 43px;align-items:center;gap:5px;border-top:1px solid var(--line);padding:8px 0}.set input{padding:7px 4px;text-align:center}.set button{padding:5px;font-size:13px;min-height:38px}.set.done{background:#edf6ee}.set-head{font-size:11px;color:var(--muted);padding-top:0;border:0}.plate{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0}.plate button{min-width:42px}.plate b{min-width:22px;text-align:center}.plate strong{font-size:17px}.bar{height:10px;border-radius:10px;background:#e0e7e0;overflow:hidden}.bar>div{height:100%;background:var(--accent)}nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:5px 7px calc(5px + env(safe-area-inset-bottom));z-index:3}nav>div{display:grid;grid-template-columns:repeat(5,1fr)}nav button{border:0;border-radius:8px;background:transparent;font-size:13px;color:var(--muted);padding:5px}nav button span{display:block;font-size:21px;line-height:1.2}nav button.active{background:#eaf3ed;color:var(--accent)}dialog{width:min(94vw,460px);border:1px solid var(--line);border-radius:18px;padding:18px;color:var(--ink);max-height:88vh;overflow:auto}dialog::backdrop{background:#122b25aa}.history{border-top:1px solid var(--line);padding:10px 0}.history:first-child{border:0}.error{color:var(--danger)}.chart{width:100%;height:auto;display:block}.notice{padding:10px 12px;background:#fff6df;border-radius:10px;font-size:13px;color:#735018}#toast{position:fixed;bottom:calc(76px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:10;background:#142d27;color:#fff;border-radius:10px;padding:9px 15px;max-width:90%;font-size:14px}#toast[hidden]{display:none}details summary{cursor:pointer;font-weight:600}a{color:var(--accent)}@media(min-width:550px){.set{grid-template-columns:40px 1.5fr 1fr 1fr 65px}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101c18;--paper:#192923;--ink:#e4f0e8;--muted:#a7bcb1;--line:#34473e;--accent:#268268;--danger:#ff9891}input,select,textarea,button,nav{background:var(--paper)}.metric,.set.done,.chip,nav button.active{background:#244137;color:#d0e9dc}.notice{background:#42371e;color:#f0dca7}}
- .macro{margin:16px 0}.macro .bar{margin:6px 0}.macrogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px} .macrogrid input{padding:8px 5px} </style></head><body><header><div><small>个人训练 · 本地记录 · V1.2</small><h1>减脂保肌助手</h1><div id="headerSub">恢复力量，稳步减脂</div></div><button data-cloud="open" style="margin-top:8px;color:#142d27;background:#fff">☁ 网盘同步</button></header><main id="app"></main><nav><div><button data-tab="training"><span>▤</span>训练</button><button data-tab="nutrition"><span>◉</span>饮食</button><button data-tab="health"><span>♡</span>健康</button><button data-tab="trends"><span>↗</span>趋势</button><button data-tab="settings"><span>⚙</span>设置</button></div></nav><dialog id="plateDialog"></dialog><div id="toast" hidden role="status"></div>
+ .macro{margin:16px 0}.macro .bar{margin:6px 0}.macrogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px} .macrogrid input{padding:8px 5px}  .foodrow{border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0;background:#fafbf9}.foodrow h3{margin:0}.foodrow .grid{gap:8px}.foodrow .row button{min-width:60px}.foodrow .food-estimate{font-size:13px;line-height:1.5;color:var(--accent);margin:8px 0}.foodrow select{width:100%}.meal-summary{background:#e9f1eb;padding:12px;border-radius:10px;margin:12px 0}.foodrow .macrogrid label{font-size:12px} .food-match{color:var(--accent);font-size:13px;font-weight:600;margin:6px 0}.food-suggestions{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}.food-suggestions button{padding:7px 9px;font-size:13px;min-height:34px;background:white;border:1px solid var(--line)} </style></head><body><header><div><small>个人训练 · 本地记录 · V1.4</small><h1>减脂保肌助手</h1><div id="headerSub">恢复力量，稳步减脂</div></div><button data-cloud="open" style="margin-top:8px;color:#142d27;background:#fff">☁ 网盘同步</button></header><main id="app"></main><nav><div><button data-tab="training"><span>▤</span>训练</button><button data-tab="nutrition"><span>◉</span>饮食</button><button data-tab="health"><span>♡</span>健康</button><button data-tab="trends"><span>↗</span>趋势</button><button data-tab="settings"><span>⚙</span>设置</button></div></nav><dialog id="plateDialog"></dialog><div id="toast" hidden role="status"></div>
 <script>
 'use strict';
 const KEY='fitlog-cn-v1', $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -48,8 +48,183 @@ function nutritionTotal(rows){return Object.fromEntries(macroKeys.map(k=>[k,rnd(
 function energy(t){return rnd(t.protein*4+t.carbs*4+t.fat*9)}
 function validNutrition(v){const n=v.nutrition,g=v.nutritionGoals; if(v.goalHistory!==undefined&&(!v.goalHistory||typeof v.goalHistory!=='object'||Array.isArray(v.goalHistory)||!Object.entries(v.goalHistory).every(([d,x])=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&x&&macroKeys.every(k=>typeof x[k]==='number'&&Number.isFinite(x[k])&&x[k]>0))))return false;const num=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;return (g===undefined||g&&macroKeys.every(k=>num(g[k])&&g[k]>0))&&(n===undefined||n&&typeof n==='object'&&!Array.isArray(n)&&Object.entries(n).every(([d,rows])=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&Array.isArray(rows)&&rows.every(x=>x&&['food','supp'].includes(x.kind)&&typeof x.name==='string'&&typeof x.unit==='string'&&typeof x.group==='string'&&num(x.amount)&&x.amount>0&&macroKeys.every(k=>x[k]===''||num(x[k])))))}
 function macroFields(prefix,values={}){return `<div class="macrogrid">${macroKeys.map(k=>`<div>${field(macroLabels[k]+' (g)',prefix+k,values[k]??'','type="number" min="0" step="any" inputmode="decimal" placeholder="未知留空"')}</div>`).join('')}</div>`}
-function nutritionForm(kind){let pre=kind==='food'?'food':'supp';let isFood=kind==='food';return `<form class="card" id="${pre}Form"><h2>${isFood?'添加食物':'添加补剂'}</h2>${isFood?`<label for="foodGroup">餐次</label><select id="foodGroup">${meals.map(x=>`<option>${x}</option>`).join('')}</select>${field('食物名称','foodName','','required placeholder="例如：鸡蛋、米饭"')}`:`<label for="suppGroup">补剂种类</label><select id="suppGroup">${supps.map(x=>`<option>${x}</option>`).join('')}</select>${field('产品名称（可选）','suppName','','placeholder="按包装填写"')}`}<div class="grid"><div>${field('实际食用数量',pre+'Amount',1,'required type="number" min="0.001" step="any"')}</div><div>${field('每份单位',pre+'Unit',isFood?'份':'勺','required placeholder="例：100g、勺、粒"')}</div></div><p class="muted">填写每一份的营养值（不是总摄入量）。例如每份为100g，吃了150g，就填1.5份。已知为0请填0，未知可留空。</p>${macroFields(pre,isFood?{}:{protein:24})}<p class="muted">${isFood?'营养值请参考包装或食物成分表；不自动识别食物。':'蛋白粉暂按每勺24g蛋白质，可按包装修改；不预设服用剂量。鱼油填实际总脂肪，不是单独的EPA/DHA重量。复合维生素若无宏量营养素可填0。'}</p><div id="${pre}Estimate" class="chip">本次估算：0 kcal</div><button type="submit" class="primary full">保存${isFood?'食物':'补剂'}</button></form>`}
-function renderNutrition(){let rows=nutritionDay(),t=nutritionTotal(rows),g=goalsFor(date),unknown=rows.some(x=>macroKeys.some(k=>x[k]===''));return dateBox()+`<div class="card"><div class="row between"><h2 style="margin:0">当日营养进度</h2><span class="chip">${energy(t)} / ${energy(g)} kcal</span></div><p class="muted">食物与补剂合并统计；目标为可调整的起始估算，不是必须吃满的处方。</p>${macroKeys.map(k=>{let d=rnd(g[k]-t[k]);return `<div class="macro"><div class="row between"><strong>${macroLabels[k]}</strong><span>${t[k]} / ${g[k]} g</span></div><div class="bar"><div style="width:${Math.min(100,t[k]/g[k]*100)}%;background:${d<0?'#b66c38':'var(--accent)'}"></div></div><div class="row between muted"><span>${Math.round(t[k]/g[k]*100)}%</span><span>${d>0?'还差 '+d+' g':d===0?'达到目标':'超出 '+(-d)+' g'}</span></div></div>`}).join('')}${unknown?'<p class="notice">存在未知营养值，当前汇总仅为已知摄入量，可能偏低。</p>':''}<details><summary>修改每日目标</summary><form id="goalsForm">${macroFields('goal',g)}<p class="muted">初始参考：140g蛋白质、230g碳水、60g脂肪，约2020千卡。若肾功能异常或医生要求限蛋白，应先按医嘱修改。目标自所选日期起生效，保留之前的目标。建议每4周或减重10斤复评，不自动降低热量。</p><button class="primary full" type="submit">保存目标</button></form></details></div>${nutritionForm('food')}${nutritionForm('supp')}<div class="card"><h2>当天饮食与补剂明细</h2>${[...meals,...supps].map(group=>{let entries=rows.map((x,i)=>({...x,i})).filter(x=>x.group===group);return entries.length?`<h3 style="margin-top:12px">${group}</h3>${entries.map(x=>`<div class="history row between"><div><strong>${esc(x.name)}</strong><div class="muted">${x.amount} × ${esc(x.unit)} · ${macroKeys.map(k=>macroLabels[k]+' '+(x[k]===''?'未知':rnd(x[k]*x.amount)+'g')).join(' · ')}</div></div><button data-nut-delete="${x.i}" class="danger" type="button">删除</button></div>`).join('')}`:''}).join('')||'<p class="muted">当天暂无记录。</p>'}<p class="muted">已经在补剂里记录的蛋白粉或鱼油，不要再作为食物重复录入。热量以三大营养素估算，不一定等于包装标注。</p></div>`}
+// Rounded generic estimates per 100 g edible portion; mixed dishes are approximate recipe estimates.
+// Reference background: USDA FoodData Central and common food composition data; some Chinese foods and mixed dishes are illustrative estimates, not individually verified. Portions are editable estimates.
+const foodDB=[
+["水煮鸡蛋",["鸡蛋","煮鸡蛋","白煮蛋","水煮蛋","煮蛋","白水蛋","白煮鸡蛋"],12.6,1.1,10.6,"个",50,"肉禽蛋"],
+["蛋清（熟）",["蛋清","鸡蛋白"],10.9,0.7,0.2,"个",33,"肉禽蛋"],
+["白米饭（熟）",["米饭","白米饭","熟米饭","大米饭","白饭"],2.7,28.2,0.3,"碗",150,"主食粗粮"],
+["甜玉米（熟）",["玉米","煮玉米","甜玉米","熟玉米","玉米棒","甜玉米棒"],3.4,21,1.5,"根",100,"主食粗粮"],
+["鸡胸肉（熟，无皮）",["熟鸡胸肉","鸡胸肉","鸡胸"],31,0,3.6,"份",100,"肉禽蛋"],
+["鸡胸肉（生，无皮）",["生鸡胸肉"],22.5,0,2.6,"份",100,"肉禽蛋"],
+["牛肉（熟，瘦肉）",["瘦牛肉","牛肉"],29,0,8,"份",100,"肉禽蛋"],
+["猪里脊（熟）",["猪里脊","瘦猪肉","熟猪里脊"],26,0,4,"份",100,"肉禽蛋"],
+["三文鱼（熟）",["三文鱼"],22,0,12,"份",100,"鱼虾水产"],
+["虾仁（熟）",["虾仁","虾"],24,0.2,0.3,"份",100,"鱼虾水产"],
+["红薯（熟）",["红薯","地瓜"],1.6,20.7,0.1,"份",100,"主食粗粮"],
+["土豆（水煮）",["土豆","马铃薯"],1.9,20.1,0.1,"份",100,"主食粗粮"],
+["燕麦片（干）",["燕麦","燕麦片"],13.2,67.7,6.5,"份",40,"主食粗粮"],
+["全麦面包",["全麦吐司","全麦面包"],12.5,43.1,3.5,"片",30,"主食粗粮"],
+["面条（熟，原味）",["面条","熟面条"],5.8,30.9,0.9,"碗",150,"主食粗粮"],
+["全脂牛奶",["牛奶","纯牛奶"],3.2,4.8,3.3,"杯",250,"豆制品奶类"],
+["低脂牛奶",["低脂奶"],3.3,5,1,"杯",250,"豆制品奶类"],
+["原味全脂酸奶",["酸奶","原味酸奶"],3.5,4.7,3.3,"杯",150,"豆制品奶类"],
+["香蕉（去皮）",["香蕉"],1.1,22.8,0.3,"根",118,"水果坚果"],
+["苹果（可食部）",["苹果"],0.3,13.8,0.2,"个",180,"水果坚果"],
+["西兰花（熟）",["西兰花","熟西兰花"],2.4,7.2,0.4,"份",100,"蔬菜菌菇"],
+["黄瓜（生）",["黄瓜"],0.7,3.6,0.1,"份",100,"蔬菜菌菇"],
+["番茄（生）",["西红柿","番茄","小番茄","圣女果"],0.9,3.9,0.2,"个",120,"蔬菜菌菇"],
+["食用油",["油","炒菜油","橄榄油","菜籽油","花生油"],0,0,100,"勺",10,"其他"],
+["杏仁（原味）",["杏仁","巴旦木"],21.2,21.6,49.9,"份",25,"水果坚果"],
+["豆腐（硬豆腐）",["豆腐","北豆腐","老豆腐"],17.3,2.8,8.7,"份",100,"豆制品奶类"],
+["鸡腿肉（熟，去皮）",["鸡腿","去皮鸡腿","鸡腿肉","熟鸡腿","去皮鸡腿肉"],24.8,0.0,8.2,"份",100,"肉禽蛋"],
+["鸡腿（熟，带皮）",["带皮鸡腿","烤鸡腿"],24.0,0.0,13.0,"份",100,"肉禽蛋"],
+["鸡腿肉（生，去皮）",["生鸡腿","生鸡腿肉"],19.7,0.0,4.1,"份",100,"肉禽蛋"],
+["鸡翅（熟，带皮）",["鸡翅","烤鸡翅"],26.9,0.0,19.5,"个",45,"肉禽蛋"],
+["鸡翅（生，带皮）",["生鸡翅"],17.5,0.0,12.9,"个",45,"肉禽蛋"],
+["鸡全腿（生，带皮）",["生带皮鸡腿"],16.5,0.3,16.6,"份",100,"肉禽蛋"],
+["鸡肉（熟，去皮）",["鸡肉","白切鸡去皮"],27.0,0.0,8.0,"份",100,"肉禽蛋"],
+["鸡蛋黄",["蛋黄"],15.9,3.6,26.5,"个",17,"肉禽蛋"],
+["鸡蛋（生）",["生鸡蛋"],12.6,0.7,9.5,"个",50,"肉禽蛋"],
+["火鸡胸（熟）",["火鸡肉","火鸡胸"],30.1,0.0,2.1,"份",100,"肉禽蛋"],
+["鸭肉（熟，去皮）",["鸭肉","去皮鸭肉"],23.5,0.0,11.2,"份",100,"肉禽蛋"],
+["鸭肉（熟，带皮）",["带皮鸭肉","烤鸭"],19.0,0.0,28.4,"份",100,"肉禽蛋"],
+["牛腱（熟，瘦肉）",["牛腱","牛腱子","熟牛腱"],30.0,0.0,7.0,"份",100,"肉禽蛋"],
+["牛里脊（生）",["生牛里脊","牛里脊"],19.8,0.0,17.9,"份",100,"肉禽蛋"],
+["牛腩（生，肥瘦）",["生牛腩","牛腩"],18.1,0.1,22.2,"份",100,"肉禽蛋"],
+["牛腩（炖熟，肥瘦估算）",["炖牛腩","熟牛腩"],25.0,0.0,20.0,"份",100,"肉禽蛋"],
+["牛排（熟，西冷估算）",["牛排","西冷牛排","煎牛排不含油"],27.0,0.0,12.0,"份",100,"肉禽蛋"],
+["牛肉馅（生，90%瘦）",["牛肉馅","瘦牛肉馅"],20.0,0.0,10.0,"份",100,"肉禽蛋"],
+["牛肉馅（生，80%瘦）",["肥牛肉馅","牛肉末"],17.2,0.0,20.0,"份",100,"肉禽蛋"],
+["牛肋眼（生）",["眼肉","肋眼牛排"],18.7,0.2,18.4,"份",100,"肉禽蛋"],
+["猪里脊（生）",["生猪里脊","生瘦猪肉"],21.0,0.0,2.2,"份",100,"肉禽蛋"],
+["五花肉（生）",["五花肉","生五花肉"],9.3,0.0,53.0,"份",100,"肉禽蛋"],
+["猪排（生，肥瘦）",["生猪排","猪排"],20.7,0.0,9.0,"份",100,"肉禽蛋"],
+["猪排骨（生，可食肉）",["排骨","猪排骨","生排骨"],19.1,0.0,16.3,"份",100,"肉禽蛋"],
+["猪肩肉（生）",["梅花肉","猪肩肉"],17.2,0.0,18.0,"份",100,"肉禽蛋"],
+["猪肉馅（生，肥瘦）",["猪肉馅","猪肉末"],16.9,0.0,21.2,"份",100,"肉禽蛋"],
+["猪肉（熟，瘦肉估算）",["猪肉","熟猪肉","熟瘦肉"],27.0,0.0,8.0,"份",100,"肉禽蛋"],
+["火腿（通用估算）",["火腿","火腿肉"],16.6,3.6,8.8,"片",25,"肉禽蛋"],
+["香肠（通用估算）",["香肠","烤肠","肉肠"],14.0,3.0,25.0,"根",50,"肉禽蛋"],
+["羊腿肉（生，肥瘦）",["羊肉","羊腿肉","生羊肉"],21.0,0.0,11.4,"份",100,"肉禽蛋"],
+["羊肉（熟，肥瘦估算）",["熟羊肉","烤羊肉"],25.0,0.0,16.0,"份",100,"肉禽蛋"],
+["鳕鱼（熟）",["鳕鱼","蒸鳕鱼"],22.8,0.0,0.9,"份",100,"鱼虾水产"],
+["鳕鱼（生）",["生鳕鱼"],17.8,0.0,0.7,"份",100,"鱼虾水产"],
+["三文鱼（生）",["生三文鱼","三文鱼刺身"],20.4,0.0,13.4,"份",100,"鱼虾水产"],
+["罗非鱼（熟）",["罗非鱼"],26.2,0.0,2.7,"份",100,"鱼虾水产"],
+["鲈鱼（熟，清蒸估算）",["鲈鱼","清蒸鲈鱼"],24.0,0.0,3.0,"份",100,"鱼虾水产"],
+["草鱼（生，可食部）",["草鱼","生草鱼"],16.6,0.0,5.2,"份",100,"鱼虾水产"],
+["鲫鱼（生，可食部）",["鲫鱼"],17.1,0.0,2.7,"份",100,"鱼虾水产"],
+["带鱼（生，可食部）",["带鱼"],17.7,0.0,4.9,"份",100,"鱼虾水产"],
+["金枪鱼（水浸罐头，沥干）",["金枪鱼","金枪鱼罐头","水浸金枪鱼"],25.5,0.0,0.8,"份",100,"鱼虾水产"],
+["扇贝（生，可食部）",["扇贝","贝柱"],12.1,3.2,0.5,"份",100,"鱼虾水产"],
+["鱿鱼（生，可食部）",["鱿鱼"],15.6,3.1,1.4,"份",100,"鱼虾水产"],
+["虾仁（生）",["生虾","生虾仁"],20.1,0.0,0.5,"份",100,"鱼虾水产"],
+["大白菜（生）",["白菜","大白菜","娃娃菜"],1.2,3.2,0.2,"份",100,"蔬菜菌菇"],
+["小白菜（生）",["小白菜","青菜","上海青","油菜","小油菜"],1.5,2.2,0.2,"份",100,"蔬菜菌菇"],
+["菠菜（生）",["菠菜"],2.9,3.6,0.4,"份",100,"蔬菜菌菇"],
+["菠菜（水煮）",["熟菠菜","水煮菠菜"],3.0,3.8,0.3,"份",100,"蔬菜菌菇"],
+["生菜（生）",["生菜","罗马生菜"],1.2,3.3,0.3,"份",100,"蔬菜菌菇"],
+["卷心菜（生）",["卷心菜","包菜","圆白菜","甘蓝","洋白菜"],1.3,5.8,0.1,"份",100,"蔬菜菌菇"],
+["紫甘蓝（生）",["紫甘蓝"],1.2,6.8,0.2,"份",100,"蔬菜菌菇"],
+["花菜（生）",["花菜","菜花","白花菜","花椰菜"],1.9,5.0,0.3,"份",100,"蔬菜菌菇"],
+["西兰花（生）",["生西兰花"],2.8,6.6,0.4,"份",100,"蔬菜菌菇"],
+["胡萝卜（生）",["胡萝卜","红萝卜"],0.9,9.6,0.2,"份",100,"蔬菜菌菇"],
+["白萝卜（生）",["白萝卜","萝卜"],0.6,4.1,0.1,"份",100,"蔬菜菌菇"],
+["芹菜（生）",["芹菜","西芹"],0.7,3.0,0.2,"份",100,"蔬菜菌菇"],
+["茄子（生）",["茄子"],1.0,5.9,0.2,"份",100,"蔬菜菌菇"],
+["茄子（水煮）",["熟茄子","水煮茄子"],0.8,9.0,0.2,"份",100,"蔬菜菌菇"],
+["青椒（生）",["青椒","尖椒","青辣椒"],0.9,4.6,0.2,"份",100,"蔬菜菌菇"],
+["甜椒（生，红）",["彩椒","红椒","红甜椒"],1.0,6.0,0.3,"份",100,"蔬菜菌菇"],
+["洋葱（生）",["洋葱"],1.1,9.3,0.1,"份",100,"蔬菜菌菇"],
+["四季豆（生）",["四季豆","豆角","芸豆"],1.8,7.0,0.2,"份",100,"蔬菜菌菇"],
+["四季豆（熟）",["熟豆角","熟四季豆"],1.9,7.9,0.3,"份",100,"蔬菜菌菇"],
+["豌豆（熟）",["豌豆","青豌豆"],5.4,15.6,0.2,"份",100,"蔬菜菌菇"],
+["西葫芦（生）",["西葫芦","角瓜"],1.2,3.1,0.3,"份",100,"蔬菜菌菇"],
+["冬瓜（生）",["冬瓜"],0.4,3.0,0.2,"份",100,"蔬菜菌菇"],
+["丝瓜（生）",["丝瓜"],0.7,4.4,0.2,"份",100,"蔬菜菌菇"],
+["苦瓜（生）",["苦瓜"],1.0,3.7,0.2,"份",100,"蔬菜菌菇"],
+["南瓜（熟，水煮）",["南瓜","蒸南瓜"],0.7,4.9,0.1,"份",100,"蔬菜菌菇"],
+["莲藕（生）",["莲藕","藕"],2.6,17.2,0.1,"份",100,"蔬菜菌菇"],
+["山药（生）",["山药"],1.5,17.0,0.2,"份",100,"蔬菜菌菇"],
+["芦笋（生）",["芦笋"],2.2,3.9,0.1,"份",100,"蔬菜菌菇"],
+["绿豆芽（生）",["绿豆芽","豆芽"],3.0,5.9,0.2,"份",100,"蔬菜菌菇"],
+["香菇（鲜）",["香菇","鲜香菇"],2.2,6.8,0.5,"份",100,"蔬菜菌菇"],
+["金针菇（鲜）",["金针菇"],2.7,7.8,0.3,"份",100,"蔬菜菌菇"],
+["平菇（鲜）",["平菇","蚝菇"],3.3,6.1,0.4,"份",100,"蔬菜菌菇"],
+["白蘑菇（鲜）",["蘑菇","口蘑","白蘑菇"],3.1,3.3,0.3,"份",100,"蔬菜菌菇"],
+["黑木耳（泡发，估算）",["木耳","黑木耳","泡发木耳"],0.5,6.8,0.1,"份",100,"蔬菜菌菇"],
+["韭菜（生）",["韭菜"],2.9,4.3,0.5,"份",100,"蔬菜菌菇"],
+["空心菜（生）",["空心菜","蕹菜"],2.6,3.1,0.2,"份",100,"蔬菜菌菇"],
+["油麦菜（生，估算）",["油麦菜"],1.4,2.5,0.3,"份",100,"蔬菜菌菇"],
+["糙米饭（熟）",["糙米饭","糙米"],2.7,25.6,1.0,"碗",150,"主食粗粮"],
+["小米粥（稀，估算）",["小米粥"],1.4,8.5,0.7,"碗",250,"主食粗粮"],
+["白米粥（稀，估算）",["米粥","白粥","大米粥"],1.0,9.0,0.1,"碗",250,"主食粗粮"],
+["白馒头（蒸，估算）",["馒头","白馒头"],7.0,47.0,1.1,"个",100,"主食粗粮"],
+["花卷（估算）",["花卷"],7.0,45.0,4.0,"个",80,"主食粗粮"],
+["肉包子（估算）",["肉包子","猪肉包","包子"],9.0,30.0,10.0,"个",100,"主食粗粮"],
+["水饺（肉馅，熟，估算）",["饺子","水饺","肉饺子"],9.0,25.0,9.0,"个",25,"主食粗粮"],
+["油条（估算）",["油条"],7.0,45.0,17.0,"根",50,"主食粗粮"],
+["藜麦（熟）",["藜麦","熟藜麦"],4.4,21.3,1.9,"份",100,"主食粗粮"],
+["燕麦粥（清水煮）",["燕麦粥","熟燕麦"],2.5,12.0,1.5,"碗",200,"主食粗粮"],
+["芋头（熟）",["芋头","蒸芋头"],0.5,34.6,0.1,"份",100,"主食粗粮"],
+["意面（熟，无酱）",["意面","意大利面"],5.8,30.9,0.9,"份",150,"主食粗粮"],
+["米粉（熟，无酱）",["米粉","米线","河粉"],1.8,24.0,0.2,"碗",150,"主食粗粮"],
+["嫩豆腐（估算）",["嫩豆腐","南豆腐","内酯豆腐"],5.3,2.0,2.7,"份",100,"豆制品奶类"],
+["豆腐干（原味估算）",["豆干","豆腐干","香干"],16.0,7.0,4.0,"份",100,"豆制品奶类"],
+["豆浆（无糖）",["豆浆","无糖豆浆"],2.9,1.6,1.6,"杯",250,"豆制品奶类"],
+["毛豆（熟，去壳）",["毛豆","煮毛豆"],11.9,8.9,5.2,"份",100,"豆制品奶类"],
+["黄豆（熟）",["黄豆","煮黄豆"],18.2,8.4,9.0,"份",100,"豆制品奶类"],
+["红豆（熟，无糖）",["红豆","煮红豆"],7.5,24.8,0.1,"份",100,"豆制品奶类"],
+["绿豆（熟，无糖）",["绿豆","煮绿豆"],7.0,19.2,0.4,"份",100,"豆制品奶类"],
+["脱脂牛奶",["脱脂奶","脱脂牛奶"],3.4,5.0,0.1,"杯",250,"豆制品奶类"],
+["希腊酸奶（无糖脱脂）",["希腊酸奶","无糖希腊酸奶"],10.3,3.6,0.4,"杯",150,"豆制品奶类"],
+["橙子（去皮）",["橙子","橙"],0.9,11.8,0.1,"个",130,"水果坚果"],
+["梨（可食部）",["梨","雪梨"],0.4,15.2,0.1,"个",170,"水果坚果"],
+["葡萄",["葡萄"],0.7,18.1,0.2,"份",100,"水果坚果"],
+["西瓜（可食部）",["西瓜"],0.6,7.6,0.2,"份",200,"水果坚果"],
+["草莓",["草莓"],0.7,7.7,0.3,"份",100,"水果坚果"],
+["蓝莓",["蓝莓"],0.7,14.6,0.3,"份",100,"水果坚果"],
+["猕猴桃（去皮）",["猕猴桃","奇异果"],1.1,14.7,0.5,"个",80,"水果坚果"],
+["芒果（去皮核）",["芒果"],0.8,15.0,0.4,"份",100,"水果坚果"],
+["桃子（可食部）",["桃子","桃"],0.9,9.5,0.3,"个",150,"水果坚果"],
+["牛油果（可食部）",["牛油果","鳄梨"],2.0,8.5,14.7,"份",100,"水果坚果"],
+["核桃仁",["核桃","核桃仁"],15.2,13.7,65.2,"份",25,"水果坚果"],
+["花生仁（原味）",["花生","花生米"],25.8,16.1,49.2,"份",25,"水果坚果"],
+["腰果（原味）",["腰果"],18.2,30.2,43.9,"份",25,"水果坚果"],
+["西红柿炒鸡蛋（配方估算）",["西红柿炒鸡蛋","番茄炒蛋","西红柿炒蛋"],6.0,4.0,7.0,"份",150,"食堂菜（估算）"],
+["红烧肉（配方估算）",["红烧肉"],10.0,5.0,35.0,"份",100,"食堂菜（估算）"],
+["青椒炒肉（配方估算）",["青椒炒肉","辣椒炒肉"],11.0,5.0,12.0,"份",150,"食堂菜（估算）"],
+["清炒小白菜（含油估算）",["炒青菜","清炒小白菜","炒小白菜"],1.4,3.0,5.0,"份",150,"食堂菜（估算）"],
+["炒土豆丝（含油估算）",["土豆丝","炒土豆丝","酸辣土豆丝"],2.0,17.0,6.0,"份",150,"食堂菜（估算）"],
+["麻婆豆腐（配方估算）",["麻婆豆腐"],7.0,5.0,8.0,"份",150,"食堂菜（估算）"],
+["宫保鸡丁（配方估算）",["宫保鸡丁"],13.0,10.0,12.0,"份",150,"食堂菜（估算）"],
+["蛋炒饭（含油估算）",["蛋炒饭","炒饭"],5.0,26.0,7.0,"碗",200,"食堂菜（估算）"],
+["白砂糖",["糖","白糖","砂糖"],0.0,100.0,0.0,"勺",5,"其他"],
+["芝麻酱（原味）",["芝麻酱"],17.0,21.0,54.0,"勺",15,"其他"],
+["花生酱（原味）",["花生酱"],22.2,22.3,51.4,"勺",15,"其他"]
+];
+let foodSeq=0, lastMeal='早餐';
+function foodKey(n){return String(n||'').normalize('NFKC').replace(/\s+/g,'').toLowerCase()}
+function findFood(n){let k=foodKey(n);if(!k)return null;return foodDB.find(x=>foodKey(x[0])===k)||foodDB.find(x=>x[1].some(a=>foodKey(a)===k))||null}
+function foodSuggestions(n){let k=foodKey(n);if(!k)return [];return foodDB.filter(x=>[x[0],...x[1]].some(a=>foodKey(a).includes(k))).slice(0,8)}
+function foodOptions(){const cats=[...new Set(foodDB.map(x=>x[7]))];return cats.map(c=>`<optgroup label="${esc(c)}">${foodDB.filter(x=>x[7]===c).map(x=>`<option value="${esc(x[0])}">${esc(x[0])}</option>`).join('')}</optgroup>`).join('')}
+function showFoodSuggestions(r){const n=rowEl(r,'name').value,f=findFood(n),list=foodSuggestions(n).filter(x=>!f||x[0]!==f[0]);const box=rowEl(r,'suggest');if(!box)return;box.innerHTML=(f?`<p class="food-match">已自动换算：${esc(f[0])}${f[0].includes('估算')?'（实际配方可能差异较大）':''}</p>`:n.trim()?'<p class="muted">'+(list.length?'请选择下方最接近的食物：':'暂未收录此食物，可按包装或配料手动填写。')+'</p>':'')+(list.length?`<div class="food-suggestions">${list.map(x=>`<button type="button" data-food-choice="${esc(x[0])}">${esc(x[0])}</button>`).join('')}</div>`:'')}
+
+function mealForm(){return `<form class="card" id="mealForm"><h2>添加一餐</h2><label for="foodGroup">餐次</label><select id="foodGroup">${meals.map(x=>`<option ${x===lastMeal?'selected':''}>${x}</option>`).join('')}</select><p class="muted">每种食物单独录入，可一次保存整餐。直接输入鸡蛋、鸡腿、白菜等名称，自动填入蛋白质、碳水和脂肪。内置 ${foodDB.length} 种食物，支持中文别名与分类选择；实际克数更准确。</p><datalist id="foodOptions">${foodDB.map(x=>`<option value="${esc(x[0])}"></option>`).join('')}</datalist><div id="foodRows">${mealRow()}</div><button type="button" class="full" data-food-add>＋ 添加一种食物</button><div class="meal-summary" id="mealEstimate">本餐已知营养：0 kcal</div><button type="submit" class="primary full">保存整餐</button><p class="muted">食物成分为通用参考约数（部分参考 USDA FoodData Central，部分为估算），非逐项核验或精确检测。区分生重、熟重、可食部。普通食材不含额外烹调油；食堂混合菜标注为配方估算，已估入部分油脂，避免重复计算。包装食品、混合菜以标签或实际配料为准；未匹配请手填，未知不要填0。</p></form>`}
+function mealRow(){const id='mealRow'+(++foodSeq);return `<section class="foodrow" data-food-row id="${id}"><div class="row between"><h3>食物</h3><button type="button" class="danger" data-food-remove>删除</button></div><label for="${id}name">食物名称</label><input id="${id}name" data-food-name placeholder="例如：鸡蛋、鸡腿、白菜" autocomplete="off"><div data-food-suggest aria-live="polite"></div><label for="${id}pick">常见食物快速选择</label><select id="${id}pick" data-food-pick><option value="">选择食物库（可选）</option>${foodOptions()}</select><div class="grid"><div><label for="${id}qty">食用数量</label><input id="${id}qty" data-food-qty type="number" min="0.001" step="any" inputmode="decimal" value="100"></div><div><label for="${id}unit">计量方式</label><select id="${id}unit" data-food-unit><option value="g">克（g）</option><option value="portion">份（自定义）</option></select></div></div><p class="muted" data-food-basis>营养值按每100克填写；未知可留空。</p><div class="macrogrid">${macroKeys.map(k=>`<div><label for="${id+k}">${macroLabels[k]} (g)</label><input id="${id+k}" data-food-macro="${k}" type="number" min="0" step="any" inputmode="decimal" placeholder="未知"></div>`).join('')}</div><div class="food-estimate" data-food-estimate>等待录入</div></section>`}
+function rowEl(r,k){return r.querySelector('[data-food-'+k+']')}
+function rowBasis(r){const f=findFood(rowEl(r,'name').value),u=rowEl(r,'unit').value;return {f,u,grams:u==='g'?100:u==='portion'&&f?f[6]:null,unit:u==='g'?'100克':f?f[5]:'份'}}
+function setRowMacros(r){const {f,u,grams,unit}=rowBasis(r);rowEl(r,'basis').textContent=u==='g'?'下方为每100克可食部的营养值，可手动修改。':f?`每${unit}约${grams}克可食部，营养值按每${unit}计算；可选克数精确记录。`:'营养值按每份填写，可手动修改。';macroKeys.forEach((k,i)=>{r.querySelector(`[data-food-macro="${k}"]`).value=f?rnd(f[2+i]*grams/100):''})}
+function matchRow(r){const name=rowEl(r,'name').value.trim(), f=findFood(name), key=f?f[0]:'?'+name;if(r.dataset.match===key)return;const prev=r.dataset.match;r.dataset.match=key;rowEl(r,'pick').value=f?f[0]:'';const u=rowEl(r,'unit');u.innerHTML='<option value="g">克（g）</option><option value="portion">'+(f?esc(f[5])+'（约'+f[6]+'克）':'份（自定义）')+'</option>';if(f){u.value='portion';rowEl(r,'qty').value='1'}else{u.value='g';if(prev)rowEl(r,'qty').value='100'}setRowMacros(r)}
+function rowRecord(r){const name=rowEl(r,'name').value.trim(),q=Number(rowEl(r,'qty').value), {f,u,unit}=rowBasis(r);let x={kind:'food',group:$('#foodGroup').value,name:f?f[0]:name,unit,amount:u==='g'?q/100:q};for(const k of macroKeys){const v=r.querySelector(`[data-food-macro="${k}"]`).value;x[k]=v===''?'':Number(v)}return x}
+function mealLive(){const rows=[...document.querySelectorAll('[data-food-row]')], filled=[];for(const r of rows){let x=rowRecord(r);if(x.name&&Number.isFinite(x.amount)&&x.amount>0){filled.push(x);const t=nutritionTotal([x]);rowEl(r,'estimate').textContent=macroKeys.map(k=>macroLabels[k]+' '+(x[k]===''?'未知':t[k]+'g')).join(' · ')+' · '+energy(t)+' kcal（已知）'}else rowEl(r,'estimate').textContent='等待录入'}const t=nutritionTotal(filled), out=$('#mealEstimate');if(out)out.textContent='本餐已知营养：'+macroKeys.map(k=>macroLabels[k]+' '+t[k]+'g').join(' · ')+' · '+energy(t)+' kcal'+(filled.some(x=>macroKeys.some(k=>x[k]===''))?'（部分营养值未知）':'')}
+document.addEventListener('input',ev=>{const r=ev.target.closest('[data-food-row]');if(!r)return;if(ev.target.matches('[data-food-name]')){matchRow(r);showFoodSuggestions(r)}mealLive()});
+document.addEventListener('change',ev=>{if(ev.target.id==='foodGroup')lastMeal=ev.target.value;const r=ev.target.closest('[data-food-row]');if(!r)return;if(ev.target.matches('[data-food-pick]')&&ev.target.value){rowEl(r,'name').value=ev.target.value;matchRow(r);showFoodSuggestions(r)}else if(ev.target.matches('[data-food-unit]')){const f=findFood(rowEl(r,'name').value),q=rowEl(r,'qty');if(f){q.value=ev.target.value==='g'?rnd((Number(q.value)||1)*f[6]):rnd((Number(q.value)||100)/f[6]);}else q.value=ev.target.value==='g'?100:1;setRowMacros(r)}mealLive()});
+document.addEventListener('click',ev=>{const choice=ev.target.closest('[data-food-choice]');if(choice){const r=choice.closest('[data-food-row]');rowEl(r,'name').value=choice.dataset.foodChoice;matchRow(r);showFoodSuggestions(r);mealLive();return}if(ev.target.closest('[data-food-add]')){$('#foodRows').insertAdjacentHTML('beforeend',mealRow());$('#foodRows').lastElementChild.querySelector('[data-food-name]').focus();mealLive()}else if(ev.target.closest('[data-food-remove]')){const r=ev.target.closest('[data-food-row]');r.remove();if(!$('#foodRows').children.length)$('#foodRows').insertAdjacentHTML('beforeend',mealRow());mealLive()}});
+document.addEventListener('submit',ev=>{if(ev.target.id!=='mealForm')return;ev.preventDefault();const rows=[...document.querySelectorAll('[data-food-row]')], records=[];for(const r of rows){const x=rowRecord(r);if(!x.name){if(macroKeys.some(k=>x[k]!==''))return toast('请填写食物名称');continue}if(!Number.isFinite(x.amount)||x.amount<=0||!macroKeys.every(k=>x[k]===''||Number.isFinite(x[k])&&x[k]>=0))return toast('请检查每种食物的数量和营养值');records.push(x)}if(!records.length)return toast('请至少添加一种食物');if(records.some(x=>macroKeys.some(k=>x[k]===''))&&!confirm('有食物的营养值未知，仍保存？当天营养合计可能偏低。'))return;lastMeal=$('#foodGroup').value;(state.nutrition[date]??=[]).push(...records);if(save())toast('已保存'+lastMeal+'，共'+records.length+'种食物');render()});
+function nutritionForm(kind){if(kind==='food')return mealForm();let pre=kind==='food'?'food':'supp';let isFood=kind==='food';return `<form class="card" id="${pre}Form"><h2>${isFood?'添加食物':'添加补剂'}</h2>${isFood?`<label for="foodGroup">餐次</label><select id="foodGroup">${meals.map(x=>`<option>${x}</option>`).join('')}</select>${field('食物名称','foodName','','required placeholder="例如：鸡蛋、米饭"')}`:`<label for="suppGroup">补剂种类</label><select id="suppGroup">${supps.map(x=>`<option>${x}</option>`).join('')}</select>${field('产品名称（可选）','suppName','','placeholder="按包装填写"')}`}<div class="grid"><div>${field('实际食用数量',pre+'Amount',1,'required type="number" min="0.001" step="any"')}</div><div>${field('每份单位',pre+'Unit',isFood?'份':'勺','required placeholder="例：100g、勺、粒"')}</div></div><p class="muted">填写每一份的营养值（不是总摄入量）。例如每份为100g，吃了150g，就填1.5份。已知为0请填0，未知可留空。</p>${macroFields(pre,isFood?{}:{protein:24})}<p class="muted">${isFood?'营养值请参考包装或食物成分表；不自动识别食物。':'蛋白粉暂按每勺24g蛋白质，可按包装修改；不预设服用剂量。鱼油填实际总脂肪，不是单独的EPA/DHA重量。复合维生素若无宏量营养素可填0。'}</p><div id="${pre}Estimate" class="chip">本次估算：0 kcal</div><button type="submit" class="primary full">保存${isFood?'食物':'补剂'}</button></form>`}
+function renderNutrition(){let rows=nutritionDay(),t=nutritionTotal(rows),g=goalsFor(date),unknown=rows.some(x=>macroKeys.some(k=>x[k]===''));return dateBox()+`<div class="card"><div class="row between"><h2 style="margin:0">当日营养进度</h2><span class="chip">${energy(t)} / ${energy(g)} kcal</span></div><p class="muted">食物与补剂合并统计；目标为可调整的起始估算，不是必须吃满的处方。</p>${macroKeys.map(k=>{let d=rnd(g[k]-t[k]);return `<div class="macro"><div class="row between"><strong>${macroLabels[k]}</strong><span>${t[k]} / ${g[k]} g</span></div><div class="bar"><div style="width:${Math.min(100,t[k]/g[k]*100)}%;background:${d<0?'#b66c38':'var(--accent)'}"></div></div><div class="row between muted"><span>${Math.round(t[k]/g[k]*100)}%</span><span>${d>0?'还差 '+d+' g':d===0?'达到目标':'超出 '+(-d)+' g'}</span></div></div>`}).join('')}${unknown?'<p class="notice">存在未知营养值，当前汇总仅为已知摄入量，可能偏低。</p>':''}<details><summary>修改每日目标</summary><form id="goalsForm">${macroFields('goal',g)}<p class="muted">初始参考：140g蛋白质、230g碳水、60g脂肪，约2020千卡。若肾功能异常或医生要求限蛋白，应先按医嘱修改。目标自所选日期起生效，保留之前的目标。建议每4周或减重10斤复评，不自动降低热量。</p><button class="primary full" type="submit">保存目标</button></form></details></div>${nutritionForm('food')}${nutritionForm('supp')}<div class="card"><h2>当天饮食与补剂明细</h2>${[...meals,...supps].map(group=>{let entries=rows.map((x,i)=>({...x,i})).filter(x=>x.group===group);return entries.length?`<h3 style="margin-top:12px">${group}</h3>${entries.map(x=>`<div class="history row between"><div><strong>${esc(x.name)}</strong><div class="muted">${x.unit==='100克'?rnd(x.amount*100)+'g':x.amount+' × '+esc(x.unit)} · ${macroKeys.map(k=>macroLabels[k]+' '+(x[k]===''?'未知':rnd(x[k]*x.amount)+'g')).join(' · ')}</div></div><button data-nut-delete="${x.i}" class="danger" type="button">删除</button></div>`).join('')}`:''}).join('')||'<p class="muted">当天暂无记录。</p>'}<p class="muted">已经在补剂里记录的蛋白粉或鱼油，不要再作为食物重复录入。热量以三大营养素估算，不一定等于包装标注。</p></div>`}
 document.addEventListener('change',ev=>{if(ev.target.id==='suppGroup'){let protein=ev.target.value==='蛋白粉';$('#suppUnit').value=protein?'勺':'粒';for(const k of macroKeys)$('#supp'+k).value=protein&&k==='protein'?'24':'';$('#suppAmount').dispatchEvent(new Event('input',{bubbles:true}));}});
 document.addEventListener('input',ev=>{for(const pre of ['food','supp']){const out=$('#'+pre+'Estimate');if(!out||!ev.target.id.startsWith(pre))continue;let amount=Number($('#'+pre+'Amount').value)||0;let t=Object.fromEntries(macroKeys.map(k=>[k,(Number($('#'+pre+k).value)||0)*amount]));out.textContent='本次已知营养：'+macroKeys.map(k=>macroLabels[k]+' '+rnd(t[k])+'g').join(' · ')+' · '+energy(t)+' kcal'}});
 document.addEventListener('submit',ev=>{let id=ev.target.id;if(id==='goalsForm'){let g=Object.fromEntries(macroKeys.map(k=>[k,Number($('#goal'+k).value)]));if(!macroKeys.every(k=>Number.isFinite(g[k])&&g[k]>0))return toast('请填写大于0的三个目标');(state.goalHistory??={})[date]=g;state.nutritionGoals=goalsFor(day());if(save())toast('每日目标已保存');render()}else if(id==='foodForm'||id==='suppForm'){let pre=id==='foodForm'?'food':'supp',group=$('#'+pre+'Group').value,name=$('#'+pre+'Name').value.trim()||group,unit=$('#'+pre+'Unit').value.trim(),amount=Number($('#'+pre+'Amount').value);let x={kind:pre,group,name,unit,amount};for(const k of macroKeys){let v=$('#'+pre+k).value;x[k]=v===''?'':Number(v)}if(!unit||!Number.isFinite(amount)||amount<=0||!macroKeys.every(k=>x[k]===''||Number.isFinite(x[k])&&x[k]>=0))return toast('请输入有效的数量和营养值');(state.nutrition[date]??=[]).push(x);if(save())toast('营养记录已保存');render()}});
